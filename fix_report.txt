@@ -1,0 +1,27 @@
+=== Service Status ===
+Nothing found in stack: africool
+=== Task Details (Stuck/Preparing) ===
+No stuck tasks.
+--- proxy Logs (Last 20) ---
+no such task or service: africool_proxy
+No logs.
+--- app Logs (Last 20) ---
+no such task or service: africool_app
+No logs.
+--- db Logs (Last 20) ---
+no such task or service: africool_db
+No logs.
+--- cache Logs (Last 20) ---
+no such task or service: africool_cache
+No logs.
+--- Disk/Mem/CPU ---
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p2  468G   74G  370G  17% /
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi        10Gi       424Mi       378Mi       5.2Gi       4.9Gi
+Swap:          4.0Gi       512Ki       4.0Gi
+12
+--- Ports 80/443 ---
+tcp        0      0 0.0.0.0:80              0.0.0.0:*               LISTEN     
+tcp        0      0 0.0.0.0:8000            0.0.0.0:*               LISTEN     
+tcp6       0      0 :::8000                 :::*                    LISTEN     
